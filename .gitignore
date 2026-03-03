@@ -1,0 +1,34 @@
+game_state.jsonl
+
+# Python / Pygame ignores (from GitHub's official Python template + extras)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs and databases
+*.log
+*.sqlite
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Game-specific (you already have game_events.jsonl — good!)
+game_events.jsonl
+
+# Any build/dist folders if you add them later
+dist/
+build/
